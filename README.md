@@ -16,7 +16,7 @@
 ____|_________|____
 /___________________\</pre>
 
-I mostly build web and desktop apps. I also like messing around with computer vision and running AI models locally. Outside of coding, I'm into psychology and cats.
+I mostly build web and desktop apps. I also like messing around with computer vision and running AI models locally. Outside of coding, I'm into psychology, cats, and competitive gaming.
 
 ---
 
