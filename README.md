@@ -1,3 +1,21 @@
+<!-- Cat adapted from https://www.asciiart.eu/animals/cats -->
+<pre align="center">_____________________________
+/                             \
+|   .---------------------.   |
+|   |                     |   |
+|   |        /\_/\        |   |
+|   |       ( o.o )       |   |
+|   |        &gt; ^ &lt;        |   |
+|   |                     |   |
+|   |     hello world     |   |
+|   |                     |   |
+|   '---------------------'   |
+|                       (o)   |
+\_____________________________/
+|         |
+____|_________|____
+/___________________\</pre>
+
 I mostly build web and desktop apps. I also like messing around with computer vision and running AI models locally. Outside of coding, I'm into psychology and cats.
 
 <table>
