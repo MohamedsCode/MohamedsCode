@@ -28,6 +28,8 @@ An open-source desktop app for keeping all your projects organized in one place.
 **SAQR**\
 A UAE-focused Chrome extension and link checker for scam sites that impersonate local government agencies, banks, and other institutions. The extension warns users while they browse, and the link checker explains why a suspicious URL was flagged. Both support Arabic and English.
 
+[Try the link checker](https://saqr-nu.vercel.app/check)
+
 ---
 
 ## <img src="https://api.iconify.design/lucide:layers.svg?color=%23888888" width="18" alt=""> Stack
