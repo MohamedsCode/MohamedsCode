@@ -23,7 +23,7 @@ I mostly build web and desktop apps. I also like messing around with computer vi
 ## <img src="https://api.iconify.design/lucide:folder-dot.svg?color=%23888888" width="18" alt=""> Selected Work
 
 **[SyncUp](https://github.com/MohamedsCode/SyncUp)**\
-An open-source desktop app that helps student teams coordinate group projects. Teammates can assign tasks, track deadlines, share files, and chat in one workspace. The meeting planner uses everyone's availability to suggest times.
+An open-source desktop app for keeping all your projects organized in one place. See who's doing what, stay in sync with your teammates, and keep deadlines from slipping through the cracks.
 
 **SAQR**\
 A UAE-focused Chrome extension and link checker for scam sites that impersonate local government agencies, banks, and other institutions. The extension warns users while they browse, and the link checker explains why a suspicious URL was flagged. Both support Arabic and English.
