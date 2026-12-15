@@ -16,7 +16,7 @@
 ____|_________|____
 /___________________\</pre>
 
-I like building software that makes something easier for the people using it. I also like messing around with computer vision and running AI models locally. Outside of coding, I'm into psychology, cats, and competitive gaming.
+I like building software people can put to use right away, whether they need to get a group project organized or check if a link is a scam. I also like messing around with computer vision and running AI models locally. Outside of coding, I'm into psychology, cats, and competitive gaming.
 
 ---
 
