@@ -9,8 +9,8 @@
 
 I mostly build web and desktop apps. I also like messing around with computer vision and running AI models locally. Outside of coding, I'm into psychology and cats.
 
-| | |
-| :--- | :--- |
-| **Languages** | `TypeScript` · `Python` · `SQL` |
-| **Web & desktop** | React · Express · Electron |
-| **Computer vision** | OpenCV · MediaPipe |
+<table>
+  <tr><th align="left">Languages</th><td><code>TypeScript</code> · <code>Python</code> · <code>SQL</code></td></tr>
+  <tr><th align="left">Web &amp; desktop</th><td>React · Express · Electron</td></tr>
+  <tr><th align="left">Computer vision</th><td>OpenCV · MediaPipe</td></tr>
+</table>
