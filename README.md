@@ -7,11 +7,7 @@
    ( i l ),-''  ( l i),'  ( ( ! .-'
 ~~~
 
-## A bit about me
-
-I build web and desktop apps, and sometimes I just want to see if I can get a camera to recognize a hand gesture.
-
-I'm into psychology, too. One thing I keep coming back to when I design an interface is *where would someone click first?*
+I mostly build web and desktop apps. I also like messing around with computer vision and running AI models locally. Outside of coding, I'm into psychology and cats.
 
 | | |
 | :--- | :--- |
