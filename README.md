@@ -1,12 +1,29 @@
-```text
-   .------------.
-   | > hello_   |
-   '------------'
-       _|__|_
-```
+<pre>
+        __________________________________
+       /                                  \
+      |   .----------------------------.   |
+      |   |                            |   |
+      |   |   $ echo "hey there"       |   |
+      |   |   hey there                |   |       /\_/\
+      |   |   $ _                      |   |      ( o.o )
+      |   |                            |   |       &gt; ^ &lt;
+      |   '----------------------------'   |      /     \  _
+       \___________________________[o]____/      (   _   ) ))
+                  _|        |_                    | Area | Tools I reach for | | //
+       .---------/____________\--------.         (_|_|_|_)/
+      /  [] [] [] [] [] [] [] [] [] []  \
+     /  [] [] [] [__________] [] [] []   \
+    '-------------------------------------'
+</pre>
 
-I like building things I'd actually want to use. Lately that's meant web and desktop apps, experiments with computer vision, and a bit of tinkering with embedded systems. I'm also interested in psychology and why some interfaces feel easier to use than others.
+## A bit about me
 
-I mostly write **TypeScript** and **Python**, with some **SQL** when there's a database involved. I usually reach for **React** and **Express** for web apps, **Electron** for desktop, and **OpenCV** or **MediaPipe** for camera projects.
+I build web and desktop apps, and sometimes I just want to see if I can get a camera to recognize a hand gesture.
 
-I like using AI to make awkward tasks easier, like searching a pile of documents or asking a database a question in plain English. I also use it to sketch out ideas and talk through bugs.
+I'm into psychology, too. One thing I keep coming back to when I design an interface is *where would someone click first?*
+
+| | |
+| :--- | :--- |
+| **Languages** | `TypeScript` · `Python` · `SQL` |
+| **Web & desktop** | React · Express · Electron |
+| **Computer vision** | OpenCV · MediaPipe |
